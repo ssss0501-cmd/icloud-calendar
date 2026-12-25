@@ -11,9 +11,10 @@
 
 ## 前置条件
 
-1. Apple ID 已开启**双重认证**。
-2. 在 [appleid.apple.com](https://appleid.apple.com) 生成一个 **App 专用密码**（格式 `xxxx-xxxx-xxxx-xxxx`），第三方客户端不能使用登录密码。
-3. Python 3.9+，安装依赖：
+1. Python 3.9 及以上版本。
+2. Apple ID 已开启**双重认证**。
+3. 在 [appleid.apple.com](https://appleid.apple.com) 生成一个 **App 专用密码**（格式 `xxxx-xxxx-xxxx-xxxx`），第三方客户端不能使用登录密码。
+4. 安装依赖（也可用 `python -m pip install -r requirements.txt`）：
 
 ```bash
 python -m pip install caldav
@@ -75,6 +76,7 @@ python scripts/icloud_calendar.py delete --summary "测试日程" --calendar "�
 ```
 icloud-calendar/
 ├── SKILL.md                  # 技能定义与触发规则
+├── requirements.txt           # Python 依赖
 ├── scripts/
 │   └── icloud_calendar.py     # 日历增 / 查 / 删脚本
 └── references/
@@ -86,3 +88,7 @@ icloud-calendar/
 - 凭据只通过环境变量读取，仓库内不含任何真实账号或专用密码。
 - App 专用密码等同于 iCloud 日历访问权限；如泄露，到 Apple ID 页面撤销对应条目即可。
 - 本技能仅操作 iCloud 日历，不涉及钉钉、飞书、Google 日历。
+
+## 许可证
+
+[MIT License](LICENSE)。可自由使用、修改与再分发，保留版权声明即可。

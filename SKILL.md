@@ -1,6 +1,6 @@
 ---
 name: icloud-calendar
-description: 通过 CalDAV 直写 iCloud（苹果）日历，支持新增、查询、删除日程和列出日历。当用户要求把对话中的安排、提醒、考试/答辩/报名/会议/约会等事项录入或同步到 iPhone/iPad/Mac 系统日历、iCloud 日历，或要求从一段对话中提取时间与事项并创建日程时使用；也适用于查询 iCloud 日历已有事件、删除误建日程。不处理钉钉/飞书/谷歌等其他日历。
+description: 通过 CalDAV 直写 iCloud（苹果）日历，支持新增、查询、删除日程和列出日历。当用户要求把对话中的安排、提醒、提醒事项、日程、事件、考试/答辩/报名/会议/约会/待办等事项录入或同步到 iPhone/iPad/Mac 系统日历、Apple 日历、iCloud 日历，或要求从一段对话中提取时间与事项并创建日程、设置定时提醒时使用；也适用于查询 iCloud 日历已有事件、删除误建日程。关键词：iCloud、Apple Calendar、iPhone 日历、CalDAV、日程、提醒、事件。不处理钉钉/飞书/谷歌等其他日历。
 ---
 
 # iCloud 日历直写
